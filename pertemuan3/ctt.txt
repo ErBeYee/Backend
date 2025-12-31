@@ -1,0 +1,5 @@
+kalau mau bikin projectbar node.js ,jalankan perintah 
+npm init -y
+
+default project node js adalah common
+klaau pengen gant pake metode import export , maka didalam package.json  ditambahkan type="module"
